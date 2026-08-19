@@ -1,0 +1,23 @@
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.card-stat {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.card-stat .stat-value {
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.table-actions a, .table-actions button {
+    margin-right: 4px;
+}
+
+.login-card {
+    max-width: 420px;
+    margin: 60px auto;
+}
